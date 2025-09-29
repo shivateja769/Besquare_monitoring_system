@@ -1,0 +1,4 @@
+/home/mixtile/intgrated_app/build/CMakeFiles/edit_cache.dir
+/home/mixtile/intgrated_app/build/CMakeFiles/rebuild_cache.dir
+/home/mixtile/intgrated_app/build/CMakeFiles/integrated_app.dir
+/home/mixtile/intgrated_app/build/CMakeFiles/run.dir
